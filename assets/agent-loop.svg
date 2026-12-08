@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="260" viewBox="0 0 340 260" fill="none">
+  <defs>
+    <linearGradient id="loop-bg" x1="0" y1="0" x2="340" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1117" />
+      <stop offset="100%" stop-color="#111827" />
+    </linearGradient>
+    <linearGradient id="flow-grad" x1="170" y1="45" x2="170" y2="225" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8B5CF6" />
+      <stop offset="50%" stop-color="#22D3EE" />
+      <stop offset="100%" stop-color="#3FB950" />
+    </linearGradient>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .title { fill: #8B949E; font-size: 10.5px; letter-spacing: 0.08em; }
+      .label { fill: #E6EDF3; font-size: 12px; font-weight: 600; }
+      .sub { fill: #8B949E; font-size: 10.5px; }
+      @keyframes pulse { 0%, 100% { opacity: 0.5; } 50% { opacity: 1; } }
+      .dot { animation: pulse 2.4s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="338" height="258" rx="12" fill="url(#loop-bg)" stroke="#30363D" stroke-width="1.5" />
+  <text x="170" y="25" text-anchor="middle" class="mono title">AGENTIC SYSTEM PIPELINE</text>
+  <line x1="20" y1="36" x2="320" y2="36" stroke="#30363D" stroke-width="1" />
+
+  <!-- Connector line -->
+  <line x1="170" y1="78" x2="170" y2="205" stroke="url(#flow-grad)" stroke-width="2" stroke-dasharray="4 3" />
+
+  <!-- Node 1 -->
+  <rect x="34" y="48" width="272" height="40" rx="8" fill="#161B22" stroke="#8B5CF6" stroke-opacity="0.7" />
+  <circle cx="52" cy="68" r="4" fill="#8B5CF6" class="dot" />
+  <text x="66" y="65" class="mono label">01 · Context &amp; Retrieval</text>
+  <text x="66" y="79" class="mono sub">RAG · Redis Memory · Vector DBs</text>
+
+  <!-- Node 2 -->
+  <rect x="34" y="104" width="272" height="40" rx="8" fill="#161B22" stroke="#22D3EE" stroke-opacity="0.75" />
+  <circle cx="52" cy="124" r="4" fill="#22D3EE" class="dot" />
+  <text x="66" y="121" class="mono label">02 · Agent Orchestration</text>
+  <text x="66" y="135" class="mono sub">LangGraph · Tool Calling · Routing</text>
+
+  <!-- Node 3 -->
+  <rect x="34" y="160" width="272" height="40" rx="8" fill="#161B22" stroke="#F59E0B" stroke-opacity="0.7" />
+  <circle cx="52" cy="180" r="4" fill="#F59E0B" class="dot" />
+  <text x="66" y="177" class="mono label">03 · Policy &amp; Red-Team Gate</text>
+  <text x="66" y="191" class="mono sub">Zero-Hallucination · Prompt Defense</text>
+
+  <!-- Node 4 -->
+  <rect x="34" y="214" width="272" height="32" rx="8" fill="#161B22" stroke="#3FB950" stroke-opacity="0.75" />
+  <circle cx="52" cy="230" r="4" fill="#3FB950" class="dot" />
+  <text x="66" y="234" class="mono label">04 · FastAPI / Next.js Production</text>
+</svg>
